@@ -4,10 +4,14 @@ Repository ini berisi kumpulan proyek Machine Learning yang dikerjakan menggunak
 
 ## Struktur Repository
 
+## Struktur Repository
+
 ```text
 Machine_Learning/
 ├── Latihan_house-prices/
 │   ├── content/
+│   │   ├── train.csv
+│   │   └── test.csv
 │   └── Latihan.ipynb
 │
 ├── Tugas_car-prices/
@@ -20,11 +24,24 @@ Machine_Learning/
 │   ├── testing_deploy.py
 │   └── Tugas_car-prices.ipynb
 │
+├── TugasP13_3-Klasifikasi_3-dataset/
+│   └── Identifikasi_Dataset.ipynb
+│
+├── TugasP16_16-November-2026/
+│   ├── diabetes.csv
+│   ├── Latihan-P16_diabetes.ipynb
+│   ├── Latihan-P16_salary.ipynb
+│   └── Salary_Data.csv
+│
+├── TugasP20_Model-Klasifikasi-Gambar_Tensorflow/
+│   ├── archive (2).zip
+│   └── klasifikasi_gambar.ipynb
+│
 ├── .gitignore
 └── README.md
 ```
 
-**Catatan:** Folder `.venv` tidak disertakan dalam repository karena telah diatur dalam `.gitignore`. Virtual environment dan library dapat dibuat atau diinstal kembali pada komputer pengguna.
+**Catatan:** Folder `.venv` dan `dataset/` (hasil ekstraksi arsip) tidak disertakan dalam repository karena telah diatur dalam `.gitignore`. Virtual environment, library, dan ekstraksi dataset dapat dijalankan kembali secara otomatis pada komputer pengguna.
 
 ## Daftar Proyek
 
