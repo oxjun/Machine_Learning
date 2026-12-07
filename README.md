@@ -4,8 +4,6 @@ Repository ini berisi kumpulan proyek Machine Learning yang dikerjakan menggunak
 
 ## Struktur Repository
 
-## Struktur Repository
-
 ```text
 Machine_Learning/
 ├── Latihan_house-prices/
